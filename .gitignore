@@ -1,0 +1,10 @@
+*.log
+.env*
+.idea/
+.vscode/
+*.class
+target/
+.settings/
+.classpath
+.project
+src/main/resources/application.properties
